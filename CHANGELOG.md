@@ -5,6 +5,12 @@ All notable changes to `ai-hardware-content`. Grouped by schema version / releas
 
 ## [Unreleased]
 
+### Shared `provenance` definition (no record change)
+
+- **Added** `provenance` to `schema/_shared.schema.json`, the same definition in every atlas
+  content repository, for model-written text. No type here refers to it: no job writes the
+  text of a hardware record. The schema version is unchanged because no type's contract changed.
+
 ### Schema 3.0 (references as IDs, one stored lineage direction, strict schemas; breaking)
 
 All 138 records were converted by the consumer's `atlas migrate hardware-restructure`. The
